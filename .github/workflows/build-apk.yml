@@ -27,7 +27,7 @@ jobs:
 
       - name: Extrair arquivos do projeto
         run: |
-          unzip -o Music-X-Player-corrigido.zip -d . -x ".github/workflows/build-apk.yml"
+          unzip -o Music-X-Player-corrigido-v2.zip -d . -x ".github/workflows/build-apk.yml"
           test -f package.json
           test -f www/index.html
           test -f scripts/patch-android.js
